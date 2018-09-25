@@ -1,6 +1,7 @@
-Test
-
-![f1]
+This is a Python implementation of the uniform random generator for simple labelled planar graphs proposed in [1] and [2].
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+## References
+[1] Fusy, Éric. "Quadratic exact-size and linear approximate-size random generation of planar graphs." Discrete Mathematics & Theoretical Computer Science (2005).
+
+[2] Fusy, Éric. "Uniform random sampling of planar graphs in linear time." Random Structures & Algorithms 35.4 (2009): 464-522.
