@@ -3,4 +3,6 @@ For a class 𝓒 of any kind of objects where we can assign a size |γ| ∈ ℕ 
 ![f1]
 
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=Pr_x(\gamma)\sim x^{|\gamma|}
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=Pr_x(\gamma)\sim%20x^{|\gamma|}
+
+[f2]: http://mathurl.com/5euwuy
