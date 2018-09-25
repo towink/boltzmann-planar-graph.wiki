@@ -1,0 +1,1 @@
+![](https://github.com/towink/boltzmann-planar-graph/blob/master/decomp-overview/decomposition-rules.pdf)
