@@ -1,2 +1,2 @@
 * [[Home]]
-* [[Comprehensive introduction to Boltzmann sampling]]
+* [[Introduction to Boltzmann sampling]]
